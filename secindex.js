@@ -37,3 +37,18 @@ x = x  + 1
 x+= 1
 x++
  */
+console.log("My name is Sabhuku");
+
+let person = {
+  name: "Sabhuku",
+  street: "Pretoria Street",
+  location: {
+    city: "Pretoria",
+    hood: "Hanna Montana",
+  },
+};
+console.log(person);
+console.log(person.name);
+console.log(person.street);
+console.log(person.location.city);
+console.log(person.location.hood);
