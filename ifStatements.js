@@ -98,7 +98,7 @@ else if (presidentCandite2 === true) {
   }
 }
 */
-
+/*
 let lightsOn = "7pm";
 let lightsOFF = "7am";
 
@@ -113,5 +113,81 @@ else if (morningTime === true) {
   console.log("Turn Off lights at " + lightsOFF);
   /*
  Logic
-  */
+  
 }
+
+let password = "1234";
+
+if (password === "1234") {
+  console.log("Access granted");
+} else {
+  console.log("Access denied");
+}
+
+let isLoggedIn = true;
+let isAdmin = false;
+
+if (isLoggedIn && isAdmin) {
+  console.log("Welcome, Admin!");
+} else {
+  console.log("Access denied!");
+}
+let age = 20;
+let hasID = true;
+
+if (age >= 18 && hasID) {
+  console.log("You may enter.");
+} else {
+  console.log("Entry denied.");
+}
+*/
+let age = 16;
+let hasID = true;
+// ||OR operator returns true if at least one condition is true.
+if (age >= 18 || hasID) {
+  console.log("You may enter.");
+} else {
+  console.log("Entry denied.");
+}
+//TRUTHY ,,,,FALSY
+// switch
+
+// FUNCTIONS
+//A function is a block of code that performs a specific task.
+/*
+SYNTAX
+function	:Creates a function
+Function name	:The name of the function
+()	Parentheses :( hold parameters)
+{}	Contains the code to run
+Call	Running the function using its name followed by ()
+*/
+function intro() {
+  console.log("My name is Mazingi ");
+  console.log("l am learing java script");
+  console.log("It is nice");
+}
+intro(); //to run the code
+
+function hello() {
+  console.log("Hi!");
+}
+
+hello();
+hello();
+
+//PARAMETERS
+// A parameter is like a placeholder variable inside a function.
+
+function greet(name) {
+  console.log("Hello " + name);
+}
+greet("Mazingi"); //Argument:the value you pass when calling the function
+greet("Makura");
+greet("Mafigu");
+
+function multiply(a, b) {
+  console.log(a * b);
+}
+
+multiply(4, 6);
