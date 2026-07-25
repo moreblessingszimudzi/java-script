@@ -141,6 +141,7 @@ if (age >= 18 && hasID) {
   console.log("Entry denied.");
 }
 */
+/*
 let age = 16;
 let hasID = true;
 // ||OR operator returns true if at least one condition is true.
@@ -149,6 +150,7 @@ if (age >= 18 || hasID) {
 } else {
   console.log("Entry denied.");
 }
+  /*
 //TRUTHY ,,,,FALSY
 // switch
 
@@ -162,9 +164,10 @@ Function name	:The name of the function
 {}	Contains the code to run
 Call	Running the function using its name followed by ()
 */
+/*
 function intro() {
   console.log("My name is Mazingi ");
-  console.log("l am learing java script");
+  console.log("l am learning java script");
   console.log("It is nice");
 }
 intro(); //to run the code
@@ -179,7 +182,7 @@ hello();
 //PARAMETERS
 // A parameter is like a placeholder variable inside a function.
 
-function greet(name) {
+/*sfunction greet(name) {
   console.log("Hello " + name);
 }
 greet("Mazingi"); //Argument:the value you pass when calling the function
@@ -191,3 +194,20 @@ function multiply(a, b) {
 }
 
 multiply(4, 6);
+let name = "sabhuku";
+console.log("My name is" + name);
+*/
+let name = "Alice";
+let age = 25;
+let sentence = `My name is ${name} and I am ${age} years old.`;
+console.log(sentence.at(4));
+console.log(sentence.charAt(4));
+console.log(sentence.charCodeAt());
+console.log(sentence.codePointAt());
+console.log(sentence.concat("l am a girl"));
+console.log(sentence.endsWith("old."));
+console.log(sentence.includes("mazingi"));
+console.log(sentence.indexOf("M"));
+console.log(sentence.isWellFormed("name")); //Checks if a string contains valid Unicode data
+console.log(sentence.length);
+console.log(sentence.localeCompare());
