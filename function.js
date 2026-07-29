@@ -26,7 +26,7 @@ hello();
 //PARAMETERS
 // A parameter is like a placeholder variable inside a function.
 
-/*sfunction greet(name) {
+/*function greet(name) {
   console.log("Hello " + name);
 }
 greet("Mazingi"); //Argument:the value you pass when calling the function
@@ -41,3 +41,68 @@ multiply(4, 6);
 let name = "sabhuku";
 console.log("My name is" + name);
 */
+
+//BRO CODE
+/*function happyBirthday() {
+  console.log("Happy birthday to you");
+  console.log("Happy birthday to you");
+  // console.log(`Happy birthday dear ${username}`);
+  console.log("Happy birthday to you");
+  // console.log(`Youe are ${age} years old `);
+}
+happyBirthday();
+*/
+
+function happyBirthday(username, age) {
+  console.log("Happy birthday to you");
+  console.log("Happy birthday to you");
+  console.log(`Happy birthday dear ${username}`);
+  console.log("Happy birthday to you");
+  console.log(`You are ${age} years old `);
+}
+happyBirthday("Mazingi", 25);
+happyBirthday("sabhuku,30");
+
+//RETURN
+//"Calculate this value and send it back to wherever the function was called."
+function add(x, y) {
+  return x + y;
+}
+console.log(add(2, 3));
+
+function subract(x, y) {
+  return x - y;
+}
+console.log(subract(2, 3));
+
+function multiply(x, y) {
+  return x * y;
+}
+console.log(multiply(2, 3));
+
+function greet(name) {
+  return "Hello " + name;
+}
+console.log(greet("Mazingi"));
+
+function isEven(number) {
+  if (number % 2 === 0) {
+    return true;
+  } else {
+    return false;
+  }
+}
+console.log(isEven(5));
+
+//return number % 2 ===0? true:false
+
+function isValidEmail(email) {
+  if (email.includes("@") && email.includes(".")) {
+    return true;
+  } else {
+    return false;
+  }
+}
+
+console.log(isValidEmail("more@gmaill."));
+console.log(isValidEmail("mazingi"));
