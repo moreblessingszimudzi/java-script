@@ -80,11 +80,11 @@ function multiply(x, y) {
 }
 console.log(multiply(2, 3));
 
-function greet(name) {
+/*function greet(name) {
   return "Hello " + name;
 }
 console.log(greet("Mazingi"));
-
+*/
 function isEven(number) {
   if (number % 2 === 0) {
     return true;
@@ -106,3 +106,35 @@ function isValidEmail(email) {
 
 console.log(isValidEmail("more@gmaill."));
 console.log(isValidEmail("mazingi"));
+// FUNCTION EXPRESSION
+/*
+const gret = function (name) {
+  console.log("Hello " + name);
+};
+gret("Moreblessings");
+*/
+
+//ARROW FUNCTION
+const gret = () => {
+  console.log("Hello");
+};
+gret();
+
+const addd = (c, d) => {
+  return c + d;
+};
+
+console.log(addd(5, 3));
+
+//CALLBACK FUNCTION
+
+function greet(name) {
+  console.log("Hello " + name);
+}
+
+function processUser(callback) {
+  callback("Moreblessings");
+}
+
+processUser(greet);
+//higher-order function
